@@ -1,0 +1,44 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "rsbwd"
+version = "1.0.0"
+displayName = "Recruits SBW Driver"
+description = "Lets Recruits drive Superb Warfare ground/water vehicles and fly helicopters, using the driving and flight capability of [SBW] NPC Squads."
+
+[[dependencies.rsbwd]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.rsbwd]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.rsbwd]]
+modId = "recruits"
+type = "required"
+versionRange = "[1.15.2,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.rsbwd]]
+modId = "superbwarfare"
+type = "required"
+versionRange = "[0.8.9.1,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.rsbwd]]
+modId = "sbwnpc"
+type = "required"
+versionRange = "[0.6.0,)"
+ordering = "AFTER"
+side = "BOTH"
